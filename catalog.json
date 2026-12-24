@@ -4,17 +4,17 @@
     {
       "id": "my-apps",
       "package": "io.github.aurelius121ad.myapps",
-      "name": "My Apps",
+      "name": "AurX Store",
       "summary": "Installs and updates your apps",
-      "icon": "https://raw.githubusercontent.com/Aurelius121AD/my-apps/main/icons/my-apps-9b44da9324.png",
-      "versionCode": 1,
-      "versionName": "1.0.0",
+      "icon": "https://raw.githubusercontent.com/Aurelius121AD/my-apps/main/icons/my-apps-b9c0ba8de1.png",
+      "versionCode": 2,
+      "versionName": "1.1.0",
       "minSdk": 29,
       "released": "2026-12-24",
-      "notes": "First release.",
-      "size": 45680,
-      "sha256": "eb6e1b0c812f231800a7debe922312bf4ab2f876701cf180422ef6f494e7ae7a",
-      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/my-apps-v1.0.0/my-apps.apk"
+      "notes": "New name: My Apps is now AurX Store. New gold and black look, new icon and a new opening.",
+      "size": 50420,
+      "sha256": "548b043e903001d63fd9b5146135f1dc48d5e02647baa87b3111446ccac15480",
+      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/my-apps-v1.1.0/my-apps.apk"
     },
     {
       "id": "monovault",
