@@ -30,6 +30,21 @@
       "size": 1079005,
       "sha256": "706d8c116937af510d9d14584b0e1290746bbe6c099e2df0108385ed67d67d4e",
       "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/monovault-v1.0.0/monovault.apk"
+    },
+    {
+      "id": "meetpin",
+      "package": "io.github.aurelius121ad.meetpin",
+      "name": "MeetPin",
+      "summary": "Meet up with friends on a live map",
+      "icon": "https://raw.githubusercontent.com/Aurelius121AD/my-apps/main/icons/meetpin-5ab9850835.png",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 29,
+      "released": "2026-12-24",
+      "notes": "First release. Room invites open straight in the app.",
+      "size": 740379,
+      "sha256": "3366e764a155b83bd4b5aaa7600bd42b6548b098fa6904bf42497ee70708a780",
+      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/meetpin-v1.0.0/meetpin.apk"
     }
   ]
 }
