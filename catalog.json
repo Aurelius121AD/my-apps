@@ -15,6 +15,21 @@
       "size": 45680,
       "sha256": "eb6e1b0c812f231800a7debe922312bf4ab2f876701cf180422ef6f494e7ae7a",
       "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/my-apps-v1.0.0/my-apps.apk"
+    },
+    {
+      "id": "monovault",
+      "package": "app.vercel.monovault_iota.twa",
+      "name": "MonoVault",
+      "summary": "Budget and savings tracker",
+      "icon": "https://raw.githubusercontent.com/Aurelius121AD/my-apps/main/icons/monovault-0df50a09cc.png",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 24,
+      "released": "2026-12-24",
+      "notes": "First release.",
+      "size": 1079005,
+      "sha256": "706d8c116937af510d9d14584b0e1290746bbe6c099e2df0108385ed67d67d4e",
+      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/monovault-v1.0.0/monovault.apk"
     }
   ]
 }
