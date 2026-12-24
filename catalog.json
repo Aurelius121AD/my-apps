@@ -22,14 +22,14 @@
       "name": "MonoVault",
       "summary": "Budget and savings tracker",
       "icon": "https://raw.githubusercontent.com/Aurelius121AD/my-apps/main/icons/monovault-93bb5a6f36.png",
-      "versionCode": 2,
-      "versionName": "1.0.1",
-      "minSdk": 24,
+      "versionCode": 3,
+      "versionName": "1.1.0",
+      "minSdk": 29,
       "released": "2026-12-24",
-      "notes": "New logo.",
-      "size": 1083101,
-      "sha256": "6780924b9f9d66fd414a6635d67f383f90a3b711a4895c299962891814b57bad",
-      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/monovault-v1.0.1/monovault.apk"
+      "notes": "MonoVault now runs by itself, without Chrome or Brave. Please sign in once more. Your data is safe in your account.",
+      "size": 329048,
+      "sha256": "4eab893dcca8037f90755a36495ae17ab41bba35ab16be5b66c598202d68a730",
+      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/monovault-v1.1.0/monovault.apk"
     },
     {
       "id": "meetpin",
