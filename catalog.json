@@ -21,15 +21,15 @@
       "package": "app.vercel.monovault_iota.twa",
       "name": "MonoVault",
       "summary": "Budget and savings tracker",
-      "icon": "https://raw.githubusercontent.com/Aurelius121AD/my-apps/main/icons/monovault-0df50a09cc.png",
-      "versionCode": 1,
-      "versionName": "1.0.0",
+      "icon": "https://raw.githubusercontent.com/Aurelius121AD/my-apps/main/icons/monovault-93bb5a6f36.png",
+      "versionCode": 2,
+      "versionName": "1.0.1",
       "minSdk": 24,
       "released": "2026-12-24",
-      "notes": "First release.",
-      "size": 1079005,
-      "sha256": "706d8c116937af510d9d14584b0e1290746bbe6c099e2df0108385ed67d67d4e",
-      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/monovault-v1.0.0/monovault.apk"
+      "notes": "New logo.",
+      "size": 1083101,
+      "sha256": "6780924b9f9d66fd414a6635d67f383f90a3b711a4895c299962891814b57bad",
+      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/monovault-v1.0.1/monovault.apk"
     },
     {
       "id": "meetpin",
