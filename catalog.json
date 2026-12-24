@@ -45,6 +45,21 @@
       "size": 740379,
       "sha256": "5f7cd0945b766adbbdead5a87c0e24d72548197a73fcb8abc519030e40fc0ad4",
       "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/meetpin-v1.0.1/meetpin.apk"
+    },
+    {
+      "id": "trade-journal",
+      "package": "io.github.aurelius121ad.tradejournal",
+      "name": "Trade Journal",
+      "summary": "Log your trades, charts and notes",
+      "icon": "https://raw.githubusercontent.com/Aurelius121AD/my-apps/main/icons/trade-journal-34d90e1430.png",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 29,
+      "released": "2026-12-24",
+      "notes": "First release. Trades and photos stay on your phone, with an optional copy in your own cloud.",
+      "size": 149428,
+      "sha256": "a963ed239d3e98a843df3077f55998189d87175b312d7b8d77039b045d7e73e8",
+      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/trade-journal-v1.0.0/trade-journal.apk"
     }
   ]
 }
