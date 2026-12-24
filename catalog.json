@@ -37,14 +37,14 @@
       "name": "MeetPin",
       "summary": "Meet up with friends on a live map",
       "icon": "https://raw.githubusercontent.com/Aurelius121AD/my-apps/main/icons/meetpin-5ab9850835.png",
-      "versionCode": 2,
-      "versionName": "1.0.1",
+      "versionCode": 3,
+      "versionName": "1.0.2",
       "minSdk": 29,
       "released": "2026-12-24",
-      "notes": "New gold dark mode, on by default. You can still switch to light.",
-      "size": 740379,
-      "sha256": "5f7cd0945b766adbbdead5a87c0e24d72548197a73fcb8abc519030e40fc0ad4",
-      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/meetpin-v1.0.1/meetpin.apk"
+      "notes": "Fixes MeetPin closing right after you open it.",
+      "size": 758323,
+      "sha256": "29e06df5423757800a44daa534a79b328d8e0af06da4b95f0d4fa54ba035e73d",
+      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/meetpin-v1.0.2/meetpin.apk"
     },
     {
       "id": "trade-journal",
