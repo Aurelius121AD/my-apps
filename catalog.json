@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "id": "my-apps",
+      "package": "io.github.aurelius121ad.myapps",
+      "name": "My Apps",
+      "summary": "Installs and updates your apps",
+      "icon": "https://raw.githubusercontent.com/Aurelius121AD/my-apps/main/icons/my-apps-9b44da9324.png",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "minSdk": 29,
+      "released": "2026-12-24",
+      "notes": "First release.",
+      "size": 45680,
+      "sha256": "eb6e1b0c812f231800a7debe922312bf4ab2f876701cf180422ef6f494e7ae7a",
+      "apk": "https://github.com/Aurelius121AD/my-apps/releases/download/my-apps-v1.0.0/my-apps.apk"
+    }
+  ]
+}
